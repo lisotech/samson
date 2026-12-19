@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Samson Lisomona - Founder & CEO of Lisotech Innovations in Lusaka, Zambia. Business Registration, Digital Marketing, and Enterprise IT Solutions.">
-    <title>Samson Lisomona | Lisotech Innovations</title>
+    <meta name="description" content="Samson Lisomona - Founder & CEO of Lisotech Innovations in Lusaka, Zambia. Business Compliance (PACRA, ZRA, ZPPA, NAPSA, NHIMA, Council), Digital Marketing, and Enterprise IT Solutions.">
+    <title>Samson Lisomona | Portifolio</title>
 
     <!-- Website Favicon -->
     <link rel="icon" type="image/png" href="logo.png">
@@ -313,7 +313,7 @@
 
         .section-header {
             text-align: center;
-            max-width: 660px;
+            max-width: 680px;
             margin: 0 auto 3.5rem;
         }
 
@@ -440,7 +440,7 @@
 
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
             gap: 1.5rem;
         }
 
@@ -448,7 +448,7 @@
             background: #ffffff;
             border: 1px solid var(--border);
             border-radius: var(--radius);
-            padding: 2rem 1.75rem;
+            padding: 1.85rem 1.65rem;
             display: flex;
             flex-direction: column;
             transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
@@ -466,16 +466,16 @@
         }
 
         .service-icon {
-            width: 52px;
-            height: 52px;
+            width: 50px;
+            height: 50px;
             border-radius: 12px;
             background: var(--accent-soft);
             color: var(--accent);
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.35rem;
-            margin-bottom: 1.25rem;
+            font-size: 1.3rem;
+            margin-bottom: 1.15rem;
         }
 
         .service-tag {
@@ -483,22 +483,45 @@
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.8px;
-            color: var(--text-muted);
-            margin-bottom: 0.4rem;
+            color: var(--accent);
+            margin-bottom: 0.35rem;
         }
 
         .service-card h3 {
-            font-size: 1.18rem;
+            font-size: 1.12rem;
             font-weight: 700;
             color: var(--text-main);
-            margin-bottom: 0.65rem;
+            margin-bottom: 0.6rem;
         }
 
         .service-card p {
             color: var(--text-muted);
-            font-size: 0.93rem;
-            margin-bottom: 1.5rem;
+            font-size: 0.91rem;
+            margin-bottom: 1.35rem;
             flex-grow: 1;
+        }
+
+        .btn-request {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 0.65rem 1rem;
+            border-radius: 8px;
+            background: var(--bg-subtle);
+            border: 1px solid var(--border);
+            color: var(--text-main);
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-request:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
         }
 
         .service-card details {
@@ -639,6 +662,10 @@
             margin-bottom: 1.25rem;
         }
 
+        .form-group.hidden {
+            display: none;
+        }
+
         .form-group label {
             display: block;
             font-size: 0.88rem;
@@ -667,8 +694,42 @@
         }
 
         textarea.form-control {
-            min-height: 120px;
+            min-height: 115px;
             resize: vertical;
+        }
+
+        .option-pills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.75rem;
+        }
+
+        .option-pill input {
+            display: none;
+        }
+
+        .option-pill label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 0.75rem 1rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            background: var(--bg-subtle);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 0;
+            transition: all 0.2s ease;
+        }
+
+        .option-pill input:checked + label {
+            background: var(--accent-soft);
+            border-color: var(--accent);
+            color: var(--accent);
+            box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
         }
 
         /* ==================== FOOTER ==================== */
@@ -812,6 +873,10 @@
             .contact-form-wrap {
                 padding: 1.75rem;
             }
+
+            .option-pills {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -848,11 +913,11 @@
                     </div>
                     <h1>Samson Lisomona</h1>
                     <h2>Founder &amp; CEO, Lisotech Innovations</h2>
-                    <p>Empowering businesses in Zambia and beyond through strategic digital marketing, seamless corporate registration compliance, and reliable enterprise IT solutions.</p>
+                    <p>Empowering businesses in Zambia with seamless PACRA, ZRA, ZPPA, NAPSA, Worker's Compensation, NHIMA, and Council compliance, alongside modern digital marketing websites and IT solutions.</p>
 
                     <div class="hero-actions">
                         <a href="#contact" class="btn btn-primary">
-                            <i class="fa-solid fa-paper-plane"></i> Start a Project
+                            <i class="fa-solid fa-paper-plane"></i> Request a Service
                         </a>
                         <a href="#services" class="btn btn-outline-light">
                             Explore Services
@@ -861,8 +926,8 @@
 
                     <div class="hero-stats">
                         <div class="stat-item">
-                            <strong>8+</strong>
-                            <span>Core Services</span>
+                            <strong>20+</strong>
+                            <span>Services Offered</span>
                         </div>
                         <div class="stat-item">
                             <strong>100%</strong>
@@ -888,29 +953,29 @@
             <div class="container">
                 <div class="section-header">
                     <span class="section-eyebrow">About</span>
-                    <h2>Bridging Business Strategy &amp; Technology</h2>
-                    <p>Dedicated to helping entrepreneurs formalize, market, and equip their ventures for long-term growth.</p>
+                    <h2>Bridging Business Compliance &amp; Technology</h2>
+                    <p>Dedicated to helping entrepreneurs formalize, renew, market, and equip their ventures for long-term growth.</p>
                 </div>
 
                 <div class="about-grid">
                     <div class="about-text">
                         <p>Hello! I am <strong>Samson Lisomona</strong>, a passionate entrepreneur and the driving force behind <strong>Lisotech Innovations</strong>, based in Lusaka, Zambia.</p>
-                        <p>My mission is to bridge the gap between ambitious business ideas and formal establishment. Whether you are registering a new company, scaling brand visibility through digital marketing, or setting up dependable operating systems and productivity suites, Lisotech Innovations delivers practical, results-driven support.</p>
+                        <p>My mission is to bridge the gap between ambitious business ideas and formal establishment. Whether you need new registrations or annual returns for PACRA, ZRA, ZPPA, NAPSA, Worker's Compensation, NHIMA, or your local Council, a custom business or music website, or dependable IT setups, Lisotech Innovations delivers fast, reliable support.</p>
                     </div>
 
                     <div class="about-highlights">
                         <div class="highlight-box">
                             <div class="highlight-icon"><i class="fa-solid fa-shield-halved"></i></div>
                             <div>
-                                <h4>Regulatory &amp; Corporate Clarity</h4>
-                                <p>Structured guidance through Zambian business registration and compliance filings.</p>
+                                <h4>Statutory &amp; Council Compliance</h4>
+                                <p>New registrations, annual returns, renewals, and permits across all Zambian regulatory bodies.</p>
                             </div>
                         </div>
                         <div class="highlight-box">
-                            <div class="highlight-icon"><i class="fa-solid fa-rocket"></i></div>
+                            <div class="highlight-icon"><i class="fa-solid fa-globe"></i></div>
                             <div>
-                                <h4>Modern Digital Growth</h4>
-                                <p>Data-backed campaigns and online positioning built to turn visibility into revenue.</p>
+                                <h4>Websites &amp; Digital Marketing</h4>
+                                <p>Business, music, portfolio, and diary books websites, custom emails, and Facebook page management.</p>
                             </div>
                         </div>
                         <div class="highlight-box">
@@ -931,41 +996,182 @@
                 <div class="section-header">
                     <span class="section-eyebrow">What We Do</span>
                     <h2>Lisotech Innovations Services</h2>
-                    <p>Comprehensive corporate, marketing, and technical services tailored for individuals and growing organizations.</p>
+                    <p>Browse our full range of statutory compliance, council permits, digital marketing, and IT services. Click any service to request it directly.</p>
                 </div>
 
                 <div class="filter-tabs" role="tablist" aria-label="Filter services">
                     <button class="tab-btn active" data-filter="all">All Services</button>
-                    <button class="tab-btn" data-filter="business">Business &amp; Digital</button>
+                    <button class="tab-btn" data-filter="compliance">Statutory Compliance</button>
+                    <button class="tab-btn" data-filter="council">Council</button>
+                    <button class="tab-btn" data-filter="digital">Digital Marketing</button>
                     <button class="tab-btn" data-filter="it">IT &amp; Software</button>
                 </div>
 
                 <div class="services-grid">
-                    <!-- 1. Business Registration -->
-                    <article class="service-card" data-category="business">
-                        <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
-                        <span class="service-tag">Business</span>
-                        <h3>Business Registration</h3>
-                        <p>Complete regulatory compliance setup, legal structuring, and administrative filings to formally launch your enterprise in Zambia smoothly.</p>
+                    <!-- STATUTORY COMPLIANCE -->
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-building"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>PACRA (Reg / Annual Returns)</h3>
+                        <p>Business name, partnership, and limited company registrations as well as timely annual return filings.</p>
+                        <button type="button" class="btn-request" data-service="PACRA (Reg/Annual Returns)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
                     </article>
 
-                    <!-- 2. Digital Marketing -->
-                    <article class="service-card" data-category="business">
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>ZRA (Reg / Returns)</h3>
+                        <p>TPIN registration, tax clearance certificates, and monthly or annual tax return submissions.</p>
+                        <button type="button" class="btn-request" data-service="ZRA (Reg/Returns)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-file-signature"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>ZPPA (Reg / Renewal)</h3>
+                        <p>Zambia Public Procurement Authority registration and annual supplier certificate renewals for tenders.</p>
+                        <button type="button" class="btn-request" data-service="ZPPA (Reg/Renewal)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-users-gear"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>NAPSA (Reg / Returns)</h3>
+                        <p>Employer registration, employee onboarding, and monthly statutory return filings with NAPSA.</p>
+                        <button type="button" class="btn-request" data-service="NAPSA (Reg/Returns)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-user-shield"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>Worker's Compensation (Reg / Renewal)</h3>
+                        <p>Workers' Compensation Fund Control Board registration and annual certificate renewals.</p>
+                        <button type="button" class="btn-request" data-service="WORKER'S COMPENSATION (Reg/Renewal)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="compliance">
+                        <div class="service-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <span class="service-tag">Compliance</span>
+                        <h3>NHIMA (Reg / Returns)</h3>
+                        <p>National Health Insurance Management Authority employer registration and monthly return submissions.</p>
+                        <button type="button" class="btn-request" data-service="NHIMA (Reg/Returns)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <!-- COUNCIL -->
+                    <article class="service-card" data-category="council">
+                        <div class="service-icon"><i class="fa-solid fa-landmark"></i></div>
+                        <span class="service-tag">Council</span>
+                        <h3>Business Levy (Reg / Renewal)</h3>
+                        <p>Local council business levy registration and annual renewal certificates for operating legally.</p>
+                        <button type="button" class="btn-request" data-service="Council - Business Levy (Reg/Renewal)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="council">
+                        <div class="service-icon"><i class="fa-solid fa-fire-extinguisher"></i></div>
+                        <span class="service-tag">Council</span>
+                        <h3>Fire Certificate (Reg / Renewal)</h3>
+                        <p>Fire safety clearance applications and annual Fire Certificate renewals for your business premises.</p>
+                        <button type="button" class="btn-request" data-service="Council - Fire Certificate (Reg/Renewal)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="council">
+                        <div class="service-icon"><i class="fa-solid fa-notes-medical"></i></div>
+                        <span class="service-tag">Council</span>
+                        <h3>Health Permit (Reg / Renewal)</h3>
+                        <p>Public health inspection coordination, new Health Permits, and annual permit renewals.</p>
+                        <button type="button" class="btn-request" data-service="Council - Health Permit (Reg/Renewal)">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <!-- DIGITAL MARKETING -->
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Business Website</h3>
+                        <p>Responsive, professional websites built to showcase your company, services, and capture customer leads.</p>
+                        <button type="button" class="btn-request" data-service="Business Website">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-solid fa-music"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Music Website</h3>
+                        <p>Dedicated artist and producer websites for streaming tracks, promoting releases, and booking shows.</p>
+                        <button type="button" class="btn-request" data-service="Music Website">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-solid fa-id-card"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Portfolio Web</h3>
+                        <p>Clean personal portfolio websites designed for professionals, creatives, and founders to stand out online.</p>
+                        <button type="button" class="btn-request" data-service="Portfolio Web">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Diary Books Website</h3>
+                        <p>Custom web platforms for publishing, organizing, and showcasing diary books and written collections.</p>
+                        <button type="button" class="btn-request" data-service="Diary Books Website">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-solid fa-at"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Custom Emails</h3>
+                        <p>Branded domain email addresses (e.g., info@yourcompany.com) for credible business communication.</p>
+                        <button type="button" class="btn-request" data-service="Custom Emails">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
+                        <div class="service-icon"><i class="fa-brands fa-facebook"></i></div>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Facebook Company Page Creation</h3>
+                        <p>Complete setup, branding, cover design, and optimization for your official Facebook business page.</p>
+                        <button type="button" class="btn-request" data-service="Facebook Company Page Creation">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
+                    </article>
+
+                    <article class="service-card" data-category="digital">
                         <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
-                        <span class="service-tag">Marketing</span>
-                        <h3>Digital Marketing</h3>
-                        <p>Targeted ad campaigns, brand identity building, and strategic online placement to convert traffic into real commercial growth.</p>
+                        <span class="service-tag">Digital Marketing</span>
+                        <h3>Facebook Page Management</h3>
+                        <p>Consistent posting, audience engagement, and targeted growth campaigns to keep your page active.</p>
+                        <button type="button" class="btn-request" data-service="Facebook Page Management">
+                            <i class="fa-solid fa-arrow-right"></i> Request Service
+                        </button>
                     </article>
 
-                    <!-- 3. Business Growth -->
-                    <article class="service-card" data-category="business">
-                        <div class="service-icon"><i class="fa-solid fa-chart-line"></i></div>
-                        <span class="service-tag">Consultancy</span>
-                        <h3>Business Growth</h3>
-                        <p>Consultancy services geared toward setting up structural pillars, managing corporate profiles, and unlocking sustainable operational pathways.</p>
-                    </article>
-
-                    <!-- 4. Computer OS Installation -->
+                    <!-- IT & SOFTWARE -->
                     <article class="service-card" data-category="it">
                         <div class="service-icon"><i class="fa-solid fa-desktop"></i></div>
                         <span class="service-tag">IT Solutions</span>
@@ -979,7 +1185,6 @@
                         </details>
                     </article>
 
-                    <!-- 5. Computer OS Activation -->
                     <article class="service-card" data-category="it">
                         <div class="service-icon"><i class="fa-solid fa-key"></i></div>
                         <span class="service-tag">IT Solutions</span>
@@ -993,7 +1198,6 @@
                         </details>
                     </article>
 
-                    <!-- 6. Microsoft Office Installation -->
                     <article class="service-card" data-category="it">
                         <div class="service-icon"><i class="fa-solid fa-file-invoice"></i></div>
                         <span class="service-tag">Software</span>
@@ -1007,7 +1211,6 @@
                         </details>
                     </article>
 
-                    <!-- 7. Microsoft Office Activation -->
                     <article class="service-card" data-category="it">
                         <div class="service-icon"><i class="fa-solid fa-lock-open"></i></div>
                         <span class="service-tag">Software</span>
@@ -1021,7 +1224,6 @@
                         </details>
                     </article>
 
-                    <!-- 8. PowerISO -->
                     <article class="service-card" data-category="it">
                         <div class="service-icon"><i class="fa-solid fa-compact-disc"></i></div>
                         <span class="service-tag">Utilities</span>
@@ -1044,13 +1246,13 @@
                 <div class="section-header">
                     <span class="section-eyebrow">Contact</span>
                     <h2>Connect With Me</h2>
-                    <p>Ready to register your business, launch a digital campaign, or schedule an IT setup? Let's talk.</p>
+                    <p>Select your required service below to send your request straight to WhatsApp for a fast response.</p>
                 </div>
 
                 <div class="contact-grid">
                     <div class="contact-card">
                         <h3>Direct Contact</h3>
-                        <p>Reach out directly via phone, email, or WhatsApp for a prompt response.</p>
+                        <p>Reach out directly via phone, email, or WhatsApp for business registration, renewals, websites, or IT setup.</p>
 
                         <div class="contact-list">
                             <div class="contact-item">
@@ -1090,20 +1292,60 @@
                                 <label for="name">Full Name</label>
                                 <input type="text" id="name" class="form-control" placeholder="Your name" required>
                             </div>
+
                             <div class="form-group">
                                 <label for="service">Service Needed</label>
-                                <select id="service" class="form-control">
-                                    <option value="Business Registration">Business Registration</option>
-                                    <option value="Digital Marketing">Digital Marketing</option>
-                                    <option value="Business Growth Consultancy">Business Growth Consultancy</option>
-                                    <option value="OS / Microsoft Office Setup">OS / Microsoft Office Setup</option>
-                                    <option value="General Inquiry">General Inquiry</option>
+                                <select id="service" class="form-control" required>
+                                    <option value="" disabled selected>-- Select a Service --</option>
+                                    <optgroup label="Statutory Compliance">
+                                        <option value="PACRA (Reg/Annual Returns)" data-type="reg-annual">1. PACRA (Reg/Annual Returns)</option>
+                                        <option value="ZRA (Reg/Returns)" data-type="reg-returns">2. ZRA (Reg/Returns)</option>
+                                        <option value="ZPPA (Reg/Renewal)" data-type="reg-renewal">3. ZPPA (Reg/Renewal)</option>
+                                        <option value="NAPSA (Reg/Returns)" data-type="reg-returns">4. NAPSA (Reg/Returns)</option>
+                                        <option value="WORKER'S COMPENSATION (Reg/Renewal)" data-type="reg-renewal">5. WORKER'S COMPENSATION (Reg/Renewal)</option>
+                                        <option value="NHIMA (Reg/Returns)" data-type="reg-returns">6. NHIMA (Reg/Returns)</option>
+                                    </optgroup>
+                                    <optgroup label="Council">
+                                        <option value="Council - Business Levy (Reg/Renewal)" data-type="reg-renewal">1. Business Levy (Reg/Renewal)</option>
+                                        <option value="Council - Fire Certificate (Reg/Renewal)" data-type="reg-renewal">2. Fire Certificate (Reg/Renewal)</option>
+                                        <option value="Council - Health Permit (Reg/Renewal)" data-type="reg-renewal">3. Health Permit (Reg/Renewal)</option>
+                                    </optgroup>
+                                    <optgroup label="Digital Marketing">
+                                        <option value="Business Website">1. Business Website</option>
+                                        <option value="Music Website">2. Music Website</option>
+                                        <option value="Portfolio Web">3. Portfolio Web</option>
+                                        <option value="Diary Books Website">4. Diary Books Website</option>
+                                        <option value="Custom Emails">5. Custom Emails</option>
+                                        <option value="Facebook Company Page Creation">6. Facebook Company Page Creation</option>
+                                        <option value="Facebook Page Management">7. Facebook Page Management</option>
+                                    </optgroup>
+                                    <optgroup label="IT & Software">
+                                        <option value="OS / Microsoft Office Setup">OS / Microsoft Office Setup</option>
+                                        <option value="General Inquiry">General Inquiry</option>
+                                    </optgroup>
                                 </select>
                             </div>
+
+                            <!-- Dynamic New vs Renew / Returns Selector -->
+                            <div class="form-group hidden" id="serviceTypeGroup">
+                                <label id="serviceTypeLabel">Select Application Type</label>
+                                <div class="option-pills">
+                                    <div class="option-pill">
+                                        <input type="radio" id="typeNew" name="serviceType" value="New Registration" checked>
+                                        <label for="typeNew"><i class="fa-solid fa-plus-circle"></i> New Registration</label>
+                                    </div>
+                                    <div class="option-pill">
+                                        <input type="radio" id="typeRenew" name="serviceType" value="Renewal / Returns">
+                                        <label for="typeRenew" id="typeRenewLabel"><i class="fa-solid fa-rotate"></i> Renewal / Returns</label>
+                                    </div>
+                                </div>
+                            </div>
+
                             <div class="form-group">
                                 <label for="message">Message</label>
-                                <textarea id="message" class="form-control" placeholder="Tell me briefly about how I can help..." required></textarea>
+                                <textarea id="message" class="form-control" placeholder="Share any extra details (e.g., business name, timeline, or questions)..." required></textarea>
                             </div>
+
                             <button type="submit" class="btn btn-primary" style="width: 100%;">
                                 <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
                             </button>
@@ -1193,14 +1435,60 @@
             });
         });
 
+        // Dynamic New vs Renew / Returns selector in Contact Form
+        const serviceSelect = document.getElementById('service');
+        const serviceTypeGroup = document.getElementById('serviceTypeGroup');
+        const typeRenewInput = document.getElementById('typeRenew');
+        const typeRenewLabel = document.getElementById('typeRenewLabel');
+
+        function updateServiceTypeVisibility() {
+            const selectedOption = serviceSelect.options[serviceSelect.selectedIndex];
+            const typeAttr = selectedOption ? selectedOption.getAttribute('data-type') : null;
+
+            if (typeAttr) {
+                serviceTypeGroup.classList.remove('hidden');
+                if (typeAttr === 'reg-annual') {
+                    typeRenewInput.value = 'Annual Returns';
+                    typeRenewLabel.innerHTML = '<i class="fa-solid fa-rotate"></i> Annual Returns';
+                } else if (typeAttr === 'reg-returns') {
+                    typeRenewInput.value = 'Returns';
+                    typeRenewLabel.innerHTML = '<i class="fa-solid fa-rotate"></i> Returns';
+                } else {
+                    typeRenewInput.value = 'Renewal';
+                    typeRenewLabel.innerHTML = '<i class="fa-solid fa-rotate"></i> Renewal';
+                }
+            } else {
+                serviceTypeGroup.classList.add('hidden');
+            }
+        }
+
+        serviceSelect.addEventListener('change', updateServiceTypeVisibility);
+
+        // Quick-request button on each service card jumps to form and pre-selects the service
+        document.querySelectorAll('.btn-request').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const targetService = btn.dataset.service;
+                serviceSelect.value = targetService;
+                updateServiceTypeVisibility();
+                document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                setTimeout(() => document.getElementById('name').focus(), 600);
+            });
+        });
+
         // Contact form opens pre-filled WhatsApp message
         document.getElementById('contactForm').addEventListener('submit', (e) => {
             e.preventDefault();
             const name = document.getElementById('name').value.trim();
-            const service = document.getElementById('service').value;
+            const service = serviceSelect.value;
             const message = document.getElementById('message').value.trim();
 
-            const text = `Hello Samson, my name is ${name}. I'm reaching out regarding *${service}*.\n\n${message}`;
+            let serviceLine = `*${service}*`;
+            if (!serviceTypeGroup.classList.contains('hidden')) {
+                const chosenType = document.querySelector('input[name="serviceType"]:checked').value;
+                serviceLine += ` — _${chosenType}_`;
+            }
+
+            const text = `Hello Samson, my name is ${name}. I'm reaching out regarding ${serviceLine}.\n\n${message}`;
             const url = `https://wa.me/260974101130?text=${encodeURIComponent(text)}`;
             window.open(url, '_blank', 'noopener,noreferrer');
         });
